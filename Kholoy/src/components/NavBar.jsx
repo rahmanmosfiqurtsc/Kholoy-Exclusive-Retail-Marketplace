@@ -17,7 +17,7 @@ const NavBar = () => {
             <img src={Logo} alt='' href='#' />
           </div>
           <div>
-            <ul className='flex list-none gap-12 leading-6'>
+            <ul className='flex list-none gap-12 leading-6 slides'>
               <li>Home</li>
               <li>Contact</li>
               <li>About</li>
